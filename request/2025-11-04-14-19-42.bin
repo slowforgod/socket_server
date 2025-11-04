@@ -1,0 +1,10 @@
+GET /favicon.ico HTTP/1.1
+Host: 127.0.0.1:8000
+User-Agent: com.apple.WebKit.Networking/20621.3.11.11.3 Network/4277.140.33 macOS/15.6.1
+Accept: */*
+Accept-Language: ko-KR,ko;q=0.9
+Priority: u=3, i
+Accept-Encoding: gzip, deflate
+Cookie: csrftoken=snp5xxEQppssEDBHNs2T6ALolQPh5vHC
+Connection: keep-alive
+
